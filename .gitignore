@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+.expo-check/
+dist/
+android/
+ios/
+.env
